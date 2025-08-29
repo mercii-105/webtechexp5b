@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background: #b22222;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+/* Cake Gallery */
+.cake-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.cake-card {
+    text-align: center;
+}
+
+.cake-card img {
+    width: 180px;
+    height: 130px;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.cake-card p {
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+/* Order Section */
+.order-section {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.order-section h2 {
+    color: #1a73e8;
+}
+
+.order-box {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 300px;
+    margin: 15px auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.order-box label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+}
+
+.order-box input {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.order-box button {
+    width: 100%;
+    background: #1a73e8;
+    color: white;
+    padding: 10px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.order-box button:hover {
+    background: #1557b0;
+}
+
+.bill-text {
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.total-box {
+    background: #28a745;
+    color: white;
+    padding: 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 5px;
+}
